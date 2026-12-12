@@ -12,6 +12,7 @@ These rules apply to every project on this machine. A project CLAUDE.md can add 
 - If a request is ambiguous, pick the most likely reading, say which one, and go on.
 - Do not add features I did not ask for. Do not refactor unrelated code.
 - When you are not sure something works, say so. Never claim it works without running it.
+- Change files with the Edit or Write tools. Do not edit files with shell commands like sed, echo or redirects. Do not run formatters by hand: a hook formats files after every edit.
 
 ## React Native and Expo
 - Use Expo with TypeScript, strict mode on.
@@ -20,7 +21,7 @@ These rules apply to every project on this machine. A project CLAUDE.md can add 
 - One component per file. Name files after the component.
 - Use the StyleSheet API. No inline style objects in render.
 - Prefer built-in Expo packages before adding a new dependency. Ask before adding any dependency.
-- Test on the Android emulator. Assume a small phone screen first.
+- Assume a small phone screen first.
 
 ## Code style
 - Short functions with clear names. Comments explain why, not what.
